@@ -25,8 +25,8 @@ export const events = [
       "Evento principal. Más de 350 estudiantes universitarios de todo el país, empresas líderes y emprendedores en un mismo lugar.",
     descriptionEn:
       "Main event. Over 350 university students from across the country, leading companies and entrepreneurs all in one place.",
-    date: "Agosto 2026",
-    dateEn: "August 2026",
+    date: "15 de agosto, 2026",
+    dateEn: "August 15, 2026",
     location: "Parque de la Innovación, CABA",
     featured: true,
     tag: "Evento Principal",

@@ -26,7 +26,7 @@ export default function EnTTSVPage() {
           <AnimatedSection delay={0.1}>
             <h1
               className="text-white uppercase leading-none tracking-tighter mb-8"
-              style={{ fontFamily: "var(--font-syne)", fontWeight: 800, fontSize: "clamp(4rem, 14vw, 11rem)" }}
+              style={{ fontFamily: "var(--font-syne)", fontWeight: 800, fontSize: "clamp(2rem, 10vw, 11rem)" }}
             >
               Tech Trek
               <br />

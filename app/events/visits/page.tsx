@@ -33,7 +33,7 @@ export default function VisitsPage() {
               style={{
                 fontFamily: "var(--font-syne)",
                 fontWeight: 800,
-                fontSize: "clamp(4rem, 14vw, 11rem)",
+                fontSize: "clamp(2rem, 10vw, 11rem)",
               }}
             >
               TT

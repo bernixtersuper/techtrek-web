@@ -33,7 +33,7 @@ export default function TalksPage() {
               style={{
                 fontFamily: "var(--font-syne)",
                 fontWeight: 800,
-                fontSize: "clamp(4rem, 14vw, 11rem)",
+                fontSize: "clamp(2rem, 10vw, 11rem)",
               }}
             >
               TT
@@ -92,7 +92,7 @@ export default function TalksPage() {
                     style={{
                       fontFamily: "var(--font-syne)",
                       fontWeight: 800,
-                      fontSize: "clamp(2.5rem, 8vw, 7rem)",
+                      fontSize: "clamp(1.5rem, 6vw, 7rem)",
                     }}
                   >
                     {edition.speaker}

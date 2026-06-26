@@ -25,7 +25,7 @@ export default function EnTalksPage() {
           <AnimatedSection delay={0.1}>
             <h1
               className="text-white uppercase leading-none tracking-tighter mb-8"
-              style={{ fontFamily: "var(--font-syne)", fontWeight: 800, fontSize: "clamp(4rem, 14vw, 11rem)" }}
+              style={{ fontFamily: "var(--font-syne)", fontWeight: 800, fontSize: "clamp(2rem, 10vw, 11rem)" }}
             >
               TT
               <br />
@@ -57,7 +57,7 @@ export default function EnTalksPage() {
                   </p>
                   <h2
                     className="text-white uppercase leading-none tracking-tighter"
-                    style={{ fontFamily: "var(--font-syne)", fontWeight: 800, fontSize: "clamp(2.5rem, 8vw, 7rem)" }}
+                    style={{ fontFamily: "var(--font-syne)", fontWeight: 800, fontSize: "clamp(1.5rem, 6vw, 7rem)" }}
                   >
                     {edition.speaker}
                   </h2>
