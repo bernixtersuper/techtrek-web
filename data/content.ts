@@ -63,19 +63,19 @@ export const events = [
     tagEn: "Talk Series",
   },
   {
-    id: "biohack",
-    name: "BioHackathon",
-    shortName: "BioHack",
+    id: "ideathon",
+    name: "TT Ideathon x Picante",
+    shortName: "Ideathon",
     description:
-      "12 horas, 15 equipos, 3 desafíos reales de empresas. Estudiantes multidisciplinarios compiten con ideas que resuelven problemas de MedTech, Agro y Pharma.",
+      "Un ideathon overnight junto a Picante y Talo. En vez de programar, los equipos validan su modelo de negocio contra un mercado simulado con IA de ~1000 consumidores antes de pitchear ante un jurado mixto.",
     descriptionEn:
-      "12 hours, 15 teams, 3 real company challenges. Multidisciplinary students compete with ideas that solve MedTech, Agro and Pharma problems.",
-    date: "2026",
-    dateEn: "2026",
-    location: "ITBA, CABA",
+      "An overnight ideathon with Picante and Talo. Instead of building, teams validate their business model against an AI-simulated market of ~1,000 consumers before pitching to a mixed jury.",
+    date: "18 al 19 de diciembre, 2026",
+    dateEn: "December 18–19, 2026",
+    location: "CABA",
     featured: false,
-    tag: "Hackathon",
-    tagEn: "Hackathon",
+    tag: "Ideathon",
+    tagEn: "Ideathon",
   },
 ];
 
@@ -161,7 +161,7 @@ export const marqueeKeywords = [
   "Silicon Valley",
   "Startups",
   "Networking",
-  "BioHack",
+  "Ideathon",
   "Hub",
   "Talks",
   "Tech",
@@ -177,7 +177,7 @@ export const marqueeKeywordsEn = [
   "Silicon Valley",
   "Startups",
   "Networking",
-  "BioHack",
+  "Ideathon",
   "Hub",
   "Talks",
   "Tech",
@@ -194,7 +194,7 @@ export const galleryImages = [
   { src: "/images/hub/ProductoSponsorHub25vert.JPG",        label: "Hub 2025",      href: "/events/hub#hub-2025" },      // 1 tall
   { src: "/images/hub/XimenaDiaz-Youniversal-TTHUB24.JPG", label: "Hub 2024",      href: "/events/hub#hub-2024" },      // 3 sq
   { src: "/images/hub/Edusolohub25.JPG",                    label: "Hub 2025",      href: "/events/hub#hub-2025" },      // 6 sq
-  { src: "/images/talks/talk-complif.jpg",                  label: "Complif",       href: "/events/visits#complif" },    // 5 wide
+  { src: "/images/events/visits/belo/auditorio-wide.jpg",   label: "Belo",          href: "/events/visits#belo" },       // 5 wide
   { src: "/images/talks/hernankazah2.jpg",                  label: "Hernán Kazah",  href: "/events/talks#hernan-kazah" },// 4 tall
   { src: "/images/events/talks/jeremy-kraayenbrink/selfie-jeremy.jpg", label: "Jeremy Kraayenbrink", href: "/events/talks#jeremy-kraayenbrink" },// 7 sq
 ];
@@ -237,6 +237,26 @@ export interface TalkEdition {
 
 // Ordered most recent first
 export const visitEditions: VisitEdition[] = [
+  {
+    id: "belo",
+    company: "Belo",
+    date: "27 de noviembre, 2026",
+    dateSort: "2026-11-27",
+    location: "Belo HQ, CABA",
+    description:
+      "Belo y Twin, su spin-off de blockchain, nos recibieron para contar cómo construyeron una fintech cripto en Argentina y la escalaron a toda Latinoamérica. Hablamos con el CEO, Manuel Beaudroit, sobre el negocio detrás de Belo y las stablecoins de moneda local que emiten junto a Twin en Argentina, Bolivia y Brasil, pensadas para que la gente use blockchain sin darse cuenta: los beneficios de la tecnología, sin la fricción de tener que aprenderla. También hablamos de la importancia de anticiparse a las tendencias del fintech, como hicieron con Pix.",
+    descriptionEn:
+      "Belo and Twin, its blockchain spin-off, hosted us to share how they built a crypto fintech in Argentina and scaled it across Latin America. We spoke with CEO Manuel Beaudroit about the business behind Belo and the local-currency stablecoins they issue with Twin in Argentina, Bolivia, and Brazil, designed so people can use blockchain without ever knowing it — getting the benefits of the technology without the hassle of learning it. We also talked about staying ahead of fintech trends, like they did with Pix.",
+    coverImage: "/images/events/visits/belo/auditorio.jpg",
+    images: [
+      { src: "/images/events/visits/belo/speakers-presentacion.jpg", alt: "Manuel Beaudroit presentando junto a un speaker de Tech Trek" },
+      { src: "/images/events/visits/belo/auditorio-circulo.jpg", alt: "Audiencia y speakers en el auditorio de Belo" },
+      { src: "/images/events/visits/belo/auditorio-wide.jpg", alt: "Vista amplia del auditorio durante la visita a Belo" },
+      { src: "/images/events/visits/belo/beaudroit-sala.jpg", alt: "Manuel Beaudroit hablando en una segunda sala de Belo HQ" },
+      { src: "/images/events/visits/belo/beaudroit-hablando.jpg", alt: "Manuel Beaudroit respondiendo preguntas de los estudiantes" },
+      { src: "/images/events/visits/belo/banco-equipo.jpg", alt: "Equipo de Tech Trek durante la visita a Belo" },
+    ],
+  },
   {
     id: "complif",
     company: "Complif",
@@ -289,8 +309,33 @@ export interface HubEdition {
 }
 
 export const hubPage = {
-  coverImage: "/images/hub/alumnosenelhub25.JPG",
+  coverImage: "/images/hub/2026/hub26-cover.jpg",
   editions: [
+    {
+      year: "2026",
+      date: "Agosto 2026",
+      location: "Parque de la Innovación, CABA",
+      description:
+        "Nueva edición del Hub en el Parque de la Innovación: estudiantes de todo el país, empresas líderes y emprendedores compartiendo un mismo espacio, con charlas sobre inteligencia artificial, innovación y los próximos pasos del ecosistema. Con el acompañamiento de NaranjaX, Tapi y Accenture, entre otros sponsors.",
+      descriptionEn:
+        "A new edition of the Hub at the Parque de la Innovación: students from across the country, leading companies and entrepreneurs sharing the same space, with talks on artificial intelligence, innovation and what's next for the ecosystem. Backed by NaranjaX, Tapi and Accenture, among other sponsors.",
+      images: [
+        { src: "/images/hub/2026/hub26-sponsors.jpg", alt: "Banner de sponsors del Hub 2026" },
+        { src: "/images/hub/2026/hub26-equipo-escenario.jpg", alt: "Equipo Tech Trek en el escenario del Hub 2026" },
+        { src: "/images/hub/2026/hub26-tadeo-escenario.jpg", alt: "Tadeo Scardilli hablando en el escenario del Hub 2026" },
+        { src: "/images/hub/2026/hub26-staff-acreditacion.jpg", alt: "Staff y participantes en la acreditación del Hub 2026" },
+        { src: "/images/hub/2026/hub26-panel-biotech.jpg", alt: "Panel de Biotech en el Hub 2026" },
+        { src: "/images/hub/2026/hub26-selfie-tommy.jpg", alt: "Selfie grupal en el domo del Hub 2026" },
+      ],
+      team: [
+        { name: "Tadeo Scardilli",   role: "Director",    email: "tscardilli@itba.edu.ar" },
+        { name: "Bernardo Ortiz",    role: "Coordinador", email: "bortiz@itba.edu.ar" },
+        { name: "Victoria Escobar",  role: "Coordinador", email: "vescobar@itba.edu.ar" },
+        { name: "Olivia Grosso",     role: "Coordinador", email: "ogrosso@itba.edu.ar" },
+        { name: "Tommy Varas",       role: "Coordinador", email: "tvaras@itba.edu.ar" },
+        { name: "Francisco Galan",   role: "Coordinador", email: "fragalan@itba.edu.ar" },
+      ],
+    },
     {
       year: "2025",
       date: "Agosto 2025",

@@ -8,17 +8,17 @@ import { motion } from "framer-motion";
 import { useLanguage } from "@/lib/i18n";
 
 const eventMedia: Record<string, { src: string; alt: string }> = {
-  hub: { src: "/images/hub/alumnosenelhub25.JPG", alt: "Tech Trek Hub" },
+  hub: { src: "/images/hub/2026/hub26-cover.jpg", alt: "Tech Trek Hub" },
   talks: { src: "/images/events/talks/jeremy-kraayenbrink/cover.jpg", alt: "TT Talks" },
-  biohack: { src: "/images/biohack.png", alt: "BioHackathon" },
-  visits: { src: "/images/talks/talk-complif.jpg", alt: "TT Visits" },
+  ideathon: { src: "/images/ideathon-picante-soon.jpg", alt: "TT Ideathon x Picante" },
+  visits: { src: "/images/events/visits/belo/auditorio.jpg", alt: "TT Visits" },
 };
 
 const eventNumbers: Record<string, string> = {
   hub: "01",
   visits: "02",
   talks: "03",
-  biohack: "04",
+  ideathon: "04",
 };
 
 export default function Events() {

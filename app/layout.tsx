@@ -21,7 +21,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Tech Trek — Emprendedurismo en el ITBA",
   description:
-    "Tech Trek acerca el emprendedurismo a los estudiantes del ITBA. Hub, Talks y BioHackathon.",
+    "Tech Trek acerca el emprendedurismo a los estudiantes del ITBA. Hub, Talks e Ideathon.",
   icons: {
     icon: "/logos/techtrek-logo-full.png",
     apple: "/logos/techtrek-logo-full.png",

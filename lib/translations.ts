@@ -14,7 +14,7 @@ const es = {
     pre2: "se encuentra con el",
     highlight2: "futuro",
     tagline:
-      "Acercamos el emprendedurismo a los estudiantes universitarios a través del Hub, Talks y BioHackathon.",
+      "Acercamos el emprendedurismo a los estudiantes universitarios a través del Hub, Talks e Ideathon.",
     cta1: "Ver Eventos",
     cta2: "Ser Sponsor",
   },
@@ -134,7 +134,7 @@ const en: typeof es = {
     pre2: "meets",
     highlight2: "the future",
     tagline:
-      "We bring entrepreneurship closer to university students through the Hub, Talks, and BioHackathon.",
+      "We bring entrepreneurship closer to university students through the Hub, Talks, and Ideathon.",
     cta1: "See Events",
     cta2: "Be a Sponsor",
   },

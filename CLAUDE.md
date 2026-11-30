@@ -14,7 +14,7 @@ npm run build
 **Todo el contenido editable está acá.** Para cambiar texto, fotos, o listas, solo tocar este archivo:
 
 - `team` — miembros del equipo. Cada uno tiene `photo` (foto normal) y `photoCompressed` (foto side-eye que aparece cuando un vecino hace hover). Las fotos van en `public/images/team/` y `public/images/team/side-eye/`.
-- `events` — Hub, Talks, BioHackathon.
+- `events` — Hub, Talks, Ideathon.
 - `pastSponsors` — logos del carrusel. Los archivos van en `public/logos/sponsors/`.
 - `galleryImages` — fotos del bento grid. Van en `public/images/`.
 - `instagramReels` — IDs de reels de Instagram (solo el ID, no la URL completa).
